@@ -8,6 +8,6 @@ The audience for my game is quite broad, I do not want to limit people based on 
 
 I have created a few wire frames for how the user interfaces will look in my game and provided annotations alongside them.
 
-<img width="2428" height="3264" alt="Scan_20261014_125303" src="https://github.com/user-attachments/assets/c51e3e2c-3024-4a09-827d-1e6c4ffe075f" />
-<img width="2447" height="3264" alt="Scan_20261014_125334" src="https://github.com/user-attachments/assets/0d9956bb-7807-458f-b8a3-7aa67d081dc6" />
+<img width="768" height="1024" alt="Scan_20261014_125303" src="https://github.com/user-attachments/assets/c51e3e2c-3024-4a09-827d-1e6c4ffe075f" />
+<img width="768" height="1024" alt="Scan_20261014_125334" src="https://github.com/user-attachments/assets/0d9956bb-7807-458f-b8a3-7aa67d081dc6" />
 <img width="768" height="1024" alt="Untitled123_20261014124455" src="https://github.com/user-attachments/assets/b212f410-6448-4721-bc68-87bdb11d6849" />
