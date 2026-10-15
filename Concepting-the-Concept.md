@@ -4,6 +4,10 @@
 
 The audience for my game is quite broad, I do not want to limit people based on gender, income, religion or race. To do this my game will be free to play (although will have some optional in app purchases) and will feature a range of customers, so people can see themselves represented with in my game. However of course due to certain themes some people will not want to play my game because of various reasons.
 
+## The Gameplay
+
+The gameplay loop will consist of a player starting a day, serving customers, unlocking new stock, deciding which stock is out and then starting a new day again.
+
 ## The Look
 
 I have created a few wire frames for how the user interfaces will look in my game and provided annotations alongside them.
