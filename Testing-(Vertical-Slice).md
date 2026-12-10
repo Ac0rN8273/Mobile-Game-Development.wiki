@@ -1,4 +1,4 @@
-All of my tests for my vertical slice have been on a Samsung Galaxy S25.
+All of my tests for my vertical slice have been on a Samsung Galaxy S25, Android 17 on Unity 6000.3.27f2
 
 ## Test Case 1
 In this test I was testing if the aspect ratio was correct for my device.
